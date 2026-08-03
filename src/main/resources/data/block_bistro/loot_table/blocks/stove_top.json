@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:block",
+  "pools": [{
+    "rolls": 1,
+    "entries": [{ "type": "minecraft:item", "name": "block_bistro:stove_top" }],
+    "conditions": [{ "condition": "minecraft:survives_explosion" }]
+  }]
+}

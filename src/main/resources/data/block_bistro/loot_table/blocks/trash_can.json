@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:block",
+  "pools": [{
+    "rolls": 1,
+    "entries": [{ "type": "minecraft:item", "name": "block_bistro:trash_can" }],
+    "conditions": [{ "condition": "minecraft:survives_explosion" }]
+  }]
+}
