@@ -11,6 +11,7 @@ public final class BistroCommands {
 		CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->
 			dispatcher.register(Commands.literal("bistro")
 				.executes(BistroGame::help)
+				.then(Commands.literal("create").executes(BistroGame::createRestaurant))
 				.then(Commands.literal("start").executes(BistroGame::startDay))
 				.then(Commands.literal("status").executes(BistroGame::status))
 				.then(Commands.literal("serve").executes(BistroGame::serve))

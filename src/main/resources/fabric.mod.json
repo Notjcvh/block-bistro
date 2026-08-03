@@ -12,6 +12,9 @@
 	"entrypoints": {
 		"main": [
 			"dev.blockbistro.BlockBistroMod"
+		],
+		"client": [
+			"dev.blockbistro.BlockBistroClient"
 		]
 	},
 	"depends": {

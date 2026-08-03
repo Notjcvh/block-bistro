@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "block_bistro:block/bread_container" }
+  }
+}
